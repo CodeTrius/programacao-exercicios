@@ -1,5 +1,12 @@
-# ExercicioMesttra
+# Exercícios de programação
 
-Coleção de exercícios de lógica, cálculos e conversões em Java.
+Coleção de exercícios em Java e Python, organizada por linguagem.
 
-Os arquivos Java na raiz são exercícios individuais. Comece por [Exercicio1.java](Exercicio1.java) ou consulte [ConversaoDinheiro.java](ConversaoDinheiro.java) para um exercício de conversão.
+- [java/logica-mesttra](java/logica-mesttra/)
+- [java/gerenciador-de-tarefas](java/gerenciador-de-tarefas/)
+- [java/conversor-simples](java/conversor-simples/)
+- [python/conversor-de-moedas](python/conversor-de-moedas/)
+- [python/estatisticas-de-matriz](python/estatisticas-de-matriz/)
+- [python/jogo-da-cobrinha](python/jogo-da-cobrinha/)
+- [python/verificador-de-url](python/verificador-de-url/)
+- [python/meta-de-passos](python/meta-de-passos/)
