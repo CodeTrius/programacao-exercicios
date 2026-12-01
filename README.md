@@ -10,3 +10,5 @@ Coleção de exercícios em Java e Python, organizada por linguagem.
 - [python/jogo-da-cobrinha](python/jogo-da-cobrinha/)
 - [python/verificador-de-url](python/verificador-de-url/)
 - [python/meta-de-passos](python/meta-de-passos/)
+
+- [Controle multimídia pelo teclado no Windows](python/teclado-multimidia/)
