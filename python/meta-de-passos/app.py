@@ -4,6 +4,8 @@ current_steps = int(input("How many steps have you taken today? "))
 
 remaining = daily_goal - current_steps
 if remaining > 0:
-    print("You need {remaining} more steps to reach your goal!")
+    print(f"You need {remaining} more steps to reach your goal!")
+elif remaining == 0:
+    print("Congratulations! You reached your daily goal!")
 else:
-    print("Congratulations! You've exceeded your goal by {-remaining} steps!")
+    print(f"Congratulations! You've exceeded your goal by {-remaining} steps!")
